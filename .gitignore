@@ -1,0 +1,36 @@
+############################
+# Root ignore (frontend + server)
+############################
+
+# dependencies
+**/node_modules/
+
+# frontend build output (Vite)
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+
+# logs
+logs/
+**/*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# env files
+.env
+.env.*
+
+# sqlite db (local backend)
+server/parking.db
+server/parking.db-*
+**/*.sqlite
+**/*.sqlite3
+
+# editor/OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
